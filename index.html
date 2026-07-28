@@ -12,7 +12,7 @@
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="color-scheme" content="dark light" />
   <meta name="theme-color" content="#111110" />
-  <link rel="canonical" href="__SITE_URL__/" />
+  <link rel="canonical" href="https://manu2699.github.io/component-viewer/" />
 
   <!-- Icons / PWA -->
   <link rel="icon" href="icons/favicon.svg" type="image/svg+xml" />
@@ -28,8 +28,8 @@
   <meta property="og:site_name" content="Component Viewer" />
   <meta property="og:title" content="Component Viewer: Live JSX/TSX Renderer for AI-Generated Artifacts" />
   <meta property="og:description" content="Drop a JSX file and see it running. No build step, no server, fully offline. Ideal for previewing downloaded AI / Claude artifacts." />
-  <meta property="og:url" content="__SITE_URL__/" />
-  <meta property="og:image" content="__SITE_URL__/icons/og-image.png" />
+  <meta property="og:url" content="https://manu2699.github.io/component-viewer/" />
+  <meta property="og:image" content="https://manu2699.github.io/component-viewer/icons/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Component Viewer logo, an angle-bracket code mark" />
@@ -38,7 +38,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Component Viewer" />
   <meta name="twitter:description" content="Open any .jsx / .tsx file and render it live in your browser. No build, no server, offline." />
-  <meta name="twitter:image" content="__SITE_URL__/icons/og-image.png" />
+  <meta name="twitter:image" content="https://manu2699.github.io/component-viewer/icons/og-image.png" />
 
   <!-- Structured data -->
   <script type="application/ld+json">
@@ -48,7 +48,7 @@
       {
         "@type": "WebApplication",
         "name": "Component Viewer",
-        "url": "__SITE_URL__/",
+        "url": "https://manu2699.github.io/component-viewer/",
         "applicationCategory": "DeveloperApplication",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires a modern browser with JavaScript.",
@@ -642,14 +642,14 @@
     });
 
     /* ============================ SEO: absolute URLs =================
-       The published files ship with an __SITE_URL__ placeholder. If it
+       The published files ship with an https://manu2699.github.io/component-viewer placeholder. If it
        wasn't replaced at deploy time, fix canonical/OG to the live URL
        so nothing points at a broken address. */
     (function fixUrls() {
       const here = location.origin + location.pathname.replace(/index\.html$/, '');
       document.querySelectorAll('link[rel=canonical], meta[property="og:url"]').forEach(el => {
         const attr = el.tagName === 'LINK' ? 'href' : 'content';
-        if ((el.getAttribute(attr) || '').includes('__SITE_URL__')) el.setAttribute(attr, here);
+        if ((el.getAttribute(attr) || '').includes('https://manu2699.github.io/component-viewer')) el.setAttribute(attr, here);
       });
     })();
 
