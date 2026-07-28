@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://manu2699.github.io/component-viewer/sitemap.xml
+Sitemap: https://component-renderer.netlify.app/sitemap.xml
